@@ -1,0 +1,78 @@
+p {
+	font-size: 72px
+}
+
+/* wildcard selector will apply to everything
+*/
+
+*{
+	box-sizing: border-box;
+}
+
+body {
+    background-color: #ECE8E5;
+    width: 50%;
+    margin: 0;
+    padding: 20px;
+
+    color: #333333;
+    font-family: Georgia, serif;
+
+    text-align: left;
+
+}
+
+/* headings */
+
+h1 {
+	font-family: Verdana, sans-serif;
+	font-size: 36px;
+	font-weight: bold;
+	color: #333333;
+
+	margin-bottom: 25px;
+}
+
+/* links to openprocessing */
+
+a {
+	font-family: Verdana, sans-serif;
+	font-size: 18px;
+	color: #66534B;
+
+	text-decoration: none;
+}
+
+/* hover animation reference
+https://www.30secondsofcode.org/css/s/hover-underline-animation/
+*/
+
+a:hover {
+	color: #A07868;
+	text-decoration: underline;
+}
+
+/* project descriptions */
+
+p {
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+/* links to openprocessing */
+
+
+strong {
+	font-family: Verdana, sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+}
+
+/*img {
+	width: 100%;
+	height: auto;
+}
+*/
